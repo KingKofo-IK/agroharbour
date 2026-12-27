@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agro Harbour Industries Limited — Palm Processing, Plantation, Manure & Livestock</title>
+  <meta name="description" content="Agro Harbour Industries Limited is an integrated agribusiness: palm kernel processing, a palm oil plantation, organic manure supply and livestock." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Agro Harbour Industries Limited" />
+  <meta property="og:description" content="Palm kernel processing, palm oil plantation, organic manure supply and livestock." />
+  <meta property="og:type" content="website" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --mist: #F2F6F5; --fog: #DDE8E7; --line: #BFD0CF;
+      --ink: #0B1F24; --ink-soft: #3F5559;
+      --teal: #14606B; --teal-dk: #0E4650; --deep: #0A2F37; --teal-lt: #8FC1C4;
+      --amber: #E0A33A; --amber-dk: #B97F18;
+      --ff-display: "DM Serif Display", Georgia, serif;
+      --ff-body: "DM Sans", system-ui, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--mist); color: var(--ink); font-family: var(--ff-body); font-weight: 300; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+    /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0.9rem 4rem; background: rgba(242,246,245,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--fog); }
+    .brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--ink); }
+    .brand-mark { width: 38px; height: 38px; flex-shrink: 0; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .brand-name { font-family: var(--ff-display); font-size: 1.25rem; letter-spacing: 0.01em; }
+    .brand-sub { font-size: 0.58rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--teal); margin-top: 3px; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-cta { font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.65rem 1.3rem; background: var(--amber); color: var(--ink); font-weight: 500; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: var(--amber-dk); color: #fff; }
+
+    /* BUTTONS */
+    .btn-primary { padding: 0.85rem 2.2rem; background: var(--deep); color: #fff; font-family: var(--ff-body); font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--deep); transition: background 0.2s; display: inline-block; }
+    .btn-primary:hover { background: var(--teal); border-color: var(--teal); }
+    .btn-ghost { padding: 0.85rem 2.2rem; background: transparent; color: var(--ink); font-family: var(--ff-body); font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--line); transition: border-color 0.2s, color 0.2s; display: inline-block; }
+    .btn-ghost:hover { border-color: var(--teal); color: var(--teal); }
+
+    /* HERO */
+    #hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; padding-top: 68px; }
+    .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 6rem 4rem; }
+    .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); margin-bottom: 1.6rem; display: flex; align-items: center; gap: 0.8rem; }
+    .eyebrow::before { content: ""; width: 32px; height: 2px; background: var(--amber); }
+    .hero-h1 { font-family: var(--ff-display); font-size: clamp(3rem, 5vw, 5rem); font-weight: 400; line-height: 1.05; margin-bottom: 1.8rem; }
+    .hero-h1 em { font-style: italic; color: var(--teal); }
+    .hero-sub { font-size: 0.95rem; color: var(--ink-soft); max-width: 400px; margin-bottom: 2.6rem; line-height: 1.8; }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .hero-right { position: relative; overflow: hidden; background: var(--deep); }
+    .hero-right img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-right::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,47,55,0) 45%, rgba(10,47,55,0.7) 100%); }
+    .hero-strip { position: absolute; z-index: 2; bottom: 0; left: 0; right: 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgba(255,255,255,0.25); }
+    .hero-strip div { padding: 1.1rem 1.2rem; border-right: 1px solid rgba(255,255,255,0.2); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; }
+    .hero-strip div:last-child { border-right: none; }
+    .hero-strip b { display: block; font-family: var(--ff-display); font-weight: 400; font-size: 1.15rem; letter-spacing: 0; text-transform: none; color: var(--amber); margin-bottom: 2px; }
+
+    /* SHARED */
+    .section-label { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); margin-bottom: 1.2rem; }
+    .section-h2 { font-family: var(--ff-display); font-size: clamp(2rem, 3.5vw, 3.1rem); font-weight: 400; line-height: 1.12; margin-bottom: 1.6rem; }
+    .section-h2 em { font-style: italic; color: var(--teal); }
+    .lede { font-size: 0.93rem; color: var(--ink-soft); line-height: 1.9; }
+
+    /* ABOUT */
+    #about { padding: 8rem 4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+    .lede p + p { margin-top: 1.2rem; }
+    .process-list { list-style: none; }
+    .process-item { display: grid; grid-template-columns: 40px 1fr; gap: 1rem; padding: 1.4rem 0; border-bottom: 1px solid var(--fog); }
+    .process-item:first-child { border-top: 1px solid var(--fog); }
+    .dot-wrap { display: flex; flex-direction: column; align-items: center; padding-top: 0.35rem; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--amber); }
+    .dot-line { width: 1px; flex: 1; background: var(--line); margin-top: 6px; }
+    .process-item:last-child .dot-line { display: none; }
+    .process-title { font-size: 0.86rem; font-weight: 500; margin-bottom: 0.25rem; }
+    .process-desc { font-size: 0.82rem; color: var(--ink-soft); line-height: 1.7; }
+
+    /* GALLERY */
+    #gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+    .g-item { aspect-ratio: 4/3; overflow: hidden; position: relative; }
+    .g-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s; }
+    .g-item:hover img { transform: scale(1.04); }
+    .g-item span { position: absolute; left: 0; right: 0; bottom: 0; padding: 0.8rem 1rem; background: linear-gradient(transparent, rgba(10,47,55,0.8)); color: #fff; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; }
+
+    /* PRODUCTS (dark) */
+    #products { padding: 8rem 4rem; background: var(--deep); color: #fff; }
+    #products .section-label { color: var(--teal-lt); }
+    .head-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; margin-bottom: 4rem; }
+    .head-row .sub { font-size: 0.9rem; color: var(--teal-lt); max-width: 480px; line-height: 1.8; margin-top: 0.4rem; }
+    #products .btn-ghost { color: #fff; border-color: rgba(255,255,255,0.3); }
+    #products .btn-ghost:hover { border-color: var(--amber); color: var(--amber); }
+    .products-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(255,255,255,0.12); }
+    .p-card { background: var(--deep); padding: 2.6rem 2.2rem; transition: background 0.25s; }
+    .p-card:hover { background: var(--teal-dk); }
+    .p-card h3 { font-family: var(--ff-display); font-weight: 400; font-size: 1.45rem; margin-bottom: 0.8rem; }
+    .p-card p { font-size: 0.84rem; color: var(--teal-lt); line-height: 1.8; margin-bottom: 1.4rem; }
+    .p-card ul { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+    .p-card li { font-size: 0.74rem; letter-spacing: 0.05em; color: #E8F1F1; padding-left: 1.1rem; position: relative; }
+    .p-card li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 6px; height: 2px; background: var(--amber); }
+
+    /* MANURE */
+    #manure { padding: 8rem 4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+    .manure-points { display: grid; gap: 0; margin-top: 0.5rem; }
+    .manure-point { padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
+    .manure-point:first-child { border-top: 1px solid var(--line); }
+    .manure-point h3 { font-family: var(--ff-display); font-weight: 400; font-size: 1.3rem; margin-bottom: 0.35rem; }
+    .manure-point p { font-size: 0.85rem; color: var(--ink-soft); line-height: 1.75; }
+    .manure-cta { margin-top: 2rem; }
+
+    /* PLANTATION */
+    #plantation { background: var(--fog); padding: 8rem 4rem; }
+    .plantation-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 4rem; align-items: center; }
+    .plantation-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .plantation-photos .big { grid-column: 1 / -1; aspect-ratio: 16/9; }
+    .plantation-photos .ph { overflow: hidden; aspect-ratio: 4/3; }
+    .plantation-photos img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .facts { margin-top: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 2rem; }
+    .fact { border-top: 2px solid var(--amber); padding-top: 0.6rem; }
+    .fact b { display: block; font-family: var(--ff-display); font-weight: 400; font-size: 1.1rem; }
+    .fact span { font-size: 0.78rem; color: var(--ink-soft); }
+
+    /* LIVESTOCK */
+    #livestock { padding: 8rem 4rem; }
+    .live-head { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: end; margin-bottom: 3.5rem; }
+    .live-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+    .live-card { border: 1px solid var(--line); padding: 2rem 1.6rem; background: #fff; transition: border-color 0.2s, transform 0.2s; }
+    .live-card:hover { border-color: var(--teal); transform: translateY(-3px); }
+    .live-card h3 { font-family: var(--ff-display); font-weight: 400; font-size: 1.5rem; margin-bottom: 0.6rem; }
+    .live-card p { font-size: 0.82rem; color: var(--ink-soft); line-height: 1.75; margin-bottom: 1.2rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .tag { font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.6rem; background: var(--fog); color: var(--teal-dk); }
+
+    /* FACTORY */
+    #factory { padding: 8rem 4rem; background: var(--teal-dk); color: #fff; }
+    #factory .section-label { color: var(--teal-lt); }
+    #factory .section-h2 em { color: var(--amber); }
+    .factory-head { text-align: center; margin-bottom: 4.5rem; }
+    .factory-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
+    .f-card { background: rgba(255,255,255,0.06); border-left: 3px solid var(--amber); padding: 2.4rem; }
+    .f-card small { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal-lt); }
+    .f-card h3 { font-family: var(--ff-display); font-weight: 400; font-size: 1.45rem; margin: 0.5rem 0 0.7rem; }
+    .f-card p { font-size: 0.85rem; color: #D5E5E6; line-height: 1.8; }
+
+    /* CONTACT */
+    #contact { padding: 8rem 4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
+    .contact-list { margin-top: 1rem; }
+    .contact-list div { padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
+    .contact-list div:first-child { border-top: 1px solid var(--line); }
+    .contact-list small { display: block; font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.3rem; }
+    .contact-list p { font-size: 0.92rem; }
+    form { display: flex; flex-direction: column; gap: 1.1rem; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field label { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+    .field input, .field select, .field textarea { background: #fff; border: 1px solid var(--line); padding: 0.8rem 1rem; font-family: var(--ff-body); font-size: 0.88rem; color: var(--ink); width: 100%; border-radius: 0; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--teal); outline: none; }
+    .field textarea { min-height: 130px; resize: vertical; }
+    .submit { margin-top: 0.4rem; padding: 0.95rem 2.4rem; background: var(--amber); color: var(--ink); border: none; font-family: var(--ff-body); font-weight: 500; font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; align-self: flex-start; transition: background 0.2s; }
+    .submit:hover { background: var(--amber-dk); color: #fff; }
+
+    /* FOOTER */
+    footer { padding: 2rem 4rem; background: var(--ink); color: #A9BDC0; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+    footer .brand { color: #fff; }
+    footer .brand-sub { color: var(--teal-lt); }
+    footer p { font-size: 0.74rem; letter-spacing: 0.05em; }
+    footer ul { display: flex; gap: 1.6rem; list-style: none; }
+    footer a { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: #A9BDC0; text-decoration: none; }
+    footer ul a:hover { color: var(--amber); }
+
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (max-width: 900px) {
+      nav { padding: 0.8rem 1.5rem; }
+      .nav-links { display: none; }
+      #hero { grid-template-columns: 1fr; min-height: auto; }
+      .hero-left { padding: 6rem 1.5rem 3rem; }
+      .hero-right { height: 380px; }
+      .hero-strip div { padding: 0.8rem 0.6rem; font-size: 0.58rem; }
+      #about, #manure, #contact { grid-template-columns: 1fr; gap: 3rem; padding: 5rem 1.5rem; }
+      #gallery { grid-template-columns: 1fr 1fr; }
+      #products, #plantation, #livestock, #factory { padding: 5rem 1.5rem; }
+      .head-row { flex-direction: column; align-items: flex-start; }
+      .products-grid, .factory-grid { grid-template-columns: 1fr; }
+      .plantation-grid, .live-head { grid-template-columns: 1fr; gap: 2.5rem; }
+      .live-grid { grid-template-columns: 1fr 1fr; }
+      .row { grid-template-columns: 1fr; }
+      footer { flex-direction: column; text-align: center; padding: 2rem 1.5rem; }
+    }
+    @media (max-width: 520px) { .live-grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="brand" aria-label="Agro Harbour Industries Limited">
+    <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <rect width="40" height="40" fill="#0A2F37"/>
+      <path d="M6 27c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 4 3" stroke="#8FC1C4" stroke-width="2" fill="none"/>
+      <path d="M6 33c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 4 3" stroke="#14606B" stroke-width="2" fill="none"/>
+      <path d="M20 6v16M20 12c-4-1-7 0-9 3M20 12c4-1 7 0 9 3M20 17c-3-1-5 0-7 2M20 17c3-1 5 0 7 2" stroke="#E0A33A" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-text">
+      <span class="brand-name">Agro Harbour</span>
+      <span class="brand-sub">Industries Limited</span>
+    </span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#manure">Manure</a></li>
+    <li><a href="#plantation">Plantation</a></li>
+    <li><a href="#livestock">Livestock</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Request a Quote</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="eyebrow">Integrated agribusiness</p>
+    <h1 class="hero-h1">Grown, pressed<br>and <em>delivered</em><br>from one harbour.</h1>
+    <p class="hero-sub">Agro Harbour Industries Limited runs a palm oil plantation, a palm kernel processing line, an organic manure supply, and a livestock farm. One source for buyers across the agricultural chain.</p>
+    <div class="hero-actions">
+      <a href="#products" class="btn-primary">Our Products</a>
+      <a href="#manure" class="btn-ghost">Organic Manure</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="img_climber2.jpg" alt="Harvester climbing an oil palm on the plantation" />
+    <div class="hero-strip">
+      <div><b>Plantation</b>Palm oil</div>
+      <div><b>Processing</b>Kernel line</div>
+      <div><b>Manure</b>Organic</div>
+      <div><b>Livestock</b>4 types</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="reveal">
+    <p class="section-label">Who we are</p>
+    <h2 class="section-h2">Built on the land.<br><em>Refined</em> by process.</h2>
+    <div class="lede">
+      <p>Agro Harbour Industries Limited is an integrated agribusiness. We grow oil palm on our own plantation, process the fruit and kernels in-house, and supply organic manure and livestock to farmers and commercial buyers.</p>
+      <p>Because each stage sits within one company, we can offer consistent quality, clear traceability and reliable supply to industrial processors, food manufacturers, farms and traders.</p>
+    </div>
+  </div>
+  <div class="reveal">
+    <p class="section-label">How we process</p>
+    <ul class="process-list">
+      <li class="process-item"><div class="dot-wrap"><div class="dot"></div><div class="dot-line"></div></div><div><p class="process-title">Fruit reception and sterilisation</p><p class="process-desc">Fresh fruit bunches are weighed, inspected and steam-sterilised to loosen fruit and halt enzyme activity.</p></div></li>
+      <li class="process-item"><div class="dot-wrap"><div class="dot"></div><div class="dot-line"></div></div><div><p class="process-title">Threshing and digestion</p><p class="process-desc">Bunches are threshed, and the fruit is digested to break the oil-bearing cells.</p></div></li>
+      <li class="process-item"><div class="dot-wrap"><div class="dot"></div><div class="dot-line"></div></div><div><p class="process-title">Pressing and clarification</p><p class="process-desc">Oil is pressed, then clarified and purified into crude palm oil.</p></div></li>
+      <li class="process-item"><div class="dot-wrap"><div class="dot"></div><div class="dot-line"></div></div><div><p class="process-title">Kernel cracking and separation</p><p class="process-desc">Nuts are cracked and kernels separated, then pressed into palm kernel oil and palm kernel cake.</p></div></li>
+      <li class="process-item"><div class="dot-wrap"><div class="dot"></div><div class="dot-line"></div></div><div><p class="process-title">Testing and dispatch</p><p class="process-desc">Outputs are tested for free fatty acid, moisture and impurities before packing and dispatch.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" aria-label="Photo gallery">
+  <div class="g-item"><img src="img_plantation.webp" alt="Oil palm plantation" loading="lazy" /><span>The plantation</span></div>
+  <div class="g-item"><img src="img_fruits.webp" alt="Fresh palm fruit bunches" loading="lazy" /><span>Fresh fruit bunches</span></div>
+  <div class="g-item"><img src="img_climber1.jpg" alt="Palm harvesting by hand" loading="lazy" /><span>Hand harvesting</span></div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="head-row reveal">
+    <div>
+      <p class="section-label">What we produce</p>
+      <h2 class="section-h2">Three oils and cakes.<br>One <em>integrated</em> process.</h2>
+      <p class="sub">Every tonne of fresh fruit bunches yields three saleable commodities, supplied directly to business buyers with documentation.</p>
+    </div>
+    <a href="#contact" class="btn-ghost">Request Specifications</a>
+  </div>
+  <div class="products-grid reveal">
+    <div class="p-card"><h3>Crude Palm Oil</h3><p>The primary output of mesocarp pressing, supplied in bulk for refining into cooking oil, margarine and oleochemical feedstock.</p><ul><li>Low free fatty acid content</li><li>Low moisture</li><li>Bulk and drummed supply</li></ul></div>
+    <div class="p-card"><h3>Palm Kernel Oil</h3><p>Pressed from the inner kernel. Used in confectionery, personal care and pharmaceutical manufacturing.</p><ul><li>High lauric acid content</li><li>Stable at ambient temperature</li><li>Bulk and drummed supply</li></ul></div>
+    <div class="p-card"><h3>Palm Kernel Cake</h3><p>The solid residue from kernel pressing. A protein-rich ingredient for livestock and aquaculture feed.</p><ul><li>Protein-rich feed ingredient</li><li>Bagged or bulk</li><li>Low residual oil</li></ul></div>
+  </div>
+</section>
+
+<!-- MANURE -->
+<section id="manure">
+  <div class="reveal">
+    <p class="section-label">Organic manure supply</p>
+    <h2 class="section-h2">Feed the soil.<br><em>Grow</em> the next harvest.</h2>
+    <div class="lede">
+      <p>Agro Harbour supplies organic manure to crop farmers, plantation owners and gardeners. It comes from our own livestock operation and farm by-products, so it is sourced close to where it is used.</p>
+      <p>Organic manure adds nutrients and organic matter back into the soil. It suits oil palm, vegetables, cassava, maize and other field crops. Tell us your crop and acreage and we will advise on quantity.</p>
+    </div>
+    <div class="manure-cta"><a href="#contact" class="btn-primary">Order Manure</a></div>
+  </div>
+  <div class="manure-points reveal">
+    <div class="manure-point"><h3>Bulk and bagged</h3><p>Supplied by the bag for small farms and gardens, or by the truckload for plantations and large holdings.</p></div>
+    <div class="manure-point"><h3>For every crop</h3><p>Used on tree crops, vegetables, tubers and cereals. Suitable for field and nursery use.</p></div>
+    <div class="manure-point"><h3>Delivery arranged</h3><p>Pickup from our site or delivery to your farm. Share your location when you enquire.</p></div>
+  </div>
+</section>
+
+<!-- PLANTATION -->
+<section id="plantation">
+  <div class="plantation-grid">
+    <div class="plantation-photos reveal">
+      <div class="big ph"><img src="img_plantation.webp" alt="Oil palm trees on the Agro Harbour plantation" loading="lazy" /></div>
+      <div class="ph"><img src="img_climber1.jpg" alt="Harvester climbing a palm" loading="lazy" style="object-position: 50% 40%;" /></div>
+      <div class="ph"><img src="img_fruits.webp" alt="Palm fruit bunches" loading="lazy" /></div>
+    </div>
+    <div class="reveal">
+      <p class="section-label">Palm oil plantation</p>
+      <h2 class="section-h2">Our own palms.<br><em>Our own</em> fruit.</h2>
+      <div class="lede">
+        <p>Our oil palm plantation feeds the processing line directly. Harvesters cut ripe bunches by hand, so fruit reaches the mill fresh and oil quality stays high.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>Hand harvested</b><span>Ripe bunches only</span></div>
+        <div class="fact"><b>Mill-fresh fruit</b><span>Short route to processing</span></div>
+        <div class="fact"><b>Traceable supply</b><span>From palm to product</span></div>
+        <div class="fact"><b>Year-round work</b><span>Steady harvest cycles</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIVESTOCK -->
+<section id="livestock">
+  <div class="live-head reveal">
+    <div>
+      <p class="section-label">Livestock farm</p>
+      <h2 class="section-h2">Reared well.<br><em>Sold</em> with care.</h2>
+    </div>
+    <div>
+      <p class="lede">Alongside processing and farming, Agro Harbour rears and sells livestock. Animals are well fed, healthy and available to commercial and individual buyers, with peak demand around festive seasons.</p>
+      <p style="margin-top:1.4rem"><a href="#contact" class="btn-primary">Enquire About Livestock</a></p>
+    </div>
+  </div>
+  <div class="live-grid reveal">
+    <div class="live-card"><h3>Cows</h3><p>Well-reared cattle for abattoirs, commercial buyers and festive purchases.</p><div class="tags"><span class="tag">Bulk orders</span><span class="tag">Year-round</span></div></div>
+    <div class="live-card"><h3>Goats</h3><p>Local and crossbred goats for ceremonies, restaurants and individual buyers.</p><div class="tags"><span class="tag">Singles</span><span class="tag">Bulk</span></div></div>
+    <div class="live-card"><h3>Rams</h3><p>Healthy rams, with peak supply ahead of Eid and other festive seasons.</p><div class="tags"><span class="tag">Festive season</span><span class="tag">Pre-order</span></div></div>
+    <div class="live-card"><h3>Sheep</h3><p>Sheep for meat and breeding, with flexible pickup arrangements.</p><div class="tags"><span class="tag">Meat</span><span class="tag">Breeding</span></div></div>
+  </div>
+</section>
+
+<!-- FACTORY -->
+<section id="factory">
+  <div class="factory-head reveal">
+    <p class="section-label">Our facility</p>
+    <h2 class="section-h2">Full-scale. <em>In-house.</em></h2>
+  </div>
+  <div class="factory-grid reveal">
+    <div class="f-card"><small>Capacity</small><h3>High-volume throughput</h3><p>Press lines and sterilisation units set up for continuous operation and bulk contracts.</p></div>
+    <div class="f-card"><small>Quality control</small><h3>Batch testing</h3><p>Each batch is checked for free fatty acid, moisture and impurities before release.</p></div>
+    <div class="f-card"><small>Storage and handling</small><h3>Tank storage and loading</h3><p>Storage tanks protect oil quality between processing and dispatch, with loading for tankers and containers.</p></div>
+    <div class="f-card"><small>Supply chain</small><h3>Direct from source</h3><p>Fruit comes from our own plantation and from contracted growers, which keeps supply steady.</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal">
+    <p class="section-label">Get in touch</p>
+    <h2 class="section-h2">Ready to <em>source</em><br>with us?</h2>
+    <div class="contact-list">
+      <div><small>Company</small><p>Agro Harbour Industries Limited</p></div>
+      <div><small>Palm products</small><p>Crude Palm Oil · Palm Kernel Oil · Palm Kernel Cake</p></div>
+      <div><small>Farm supply</small><p>Organic Manure · Cows · Goats · Rams · Sheep</p></div>
+      <div><small>Supply type</small><p>Business orders · Bulk · Individual purchase</p></div>
+    </div>
+  </div>
+  <div class="reveal">
+    <p class="section-label">Enquiry form</p>
+    <form onsubmit="event.preventDefault(); var b=this.querySelector('.submit'); b.textContent='Enquiry Sent'; b.disabled=true;">
+      <div class="row">
+        <div class="field"><label for="fn">First name</label><input id="fn" required /></div>
+        <div class="field"><label for="ln">Last name</label><input id="ln" required /></div>
+      </div>
+      <div class="field"><label for="co">Company (optional)</label><input id="co" /></div>
+      <div class="field"><label for="em">Email</label><input id="em" type="email" required /></div>
+      <div class="field"><label for="in">Interest</label>
+        <select id="in">
+          <option value="">Select a category</option>
+          <optgroup label="Palm products"><option>Crude Palm Oil</option><option>Palm Kernel Oil</option><option>Palm Kernel Cake</option></optgroup>
+          <optgroup label="Farm supply"><option>Organic Manure</option><option>Cows</option><option>Goats</option><option>Rams</option><option>Sheep</option></optgroup>
+          <option>Palm plantation</option><option>Multiple / other</option>
+        </select>
+      </div>
+      <div class="field"><label for="ms">Your enquiry</label><textarea id="ms" placeholder="Tell us what you need: product, quantity, delivery location and timing."></textarea></div>
+      <button type="submit" class="submit">Send Enquiry</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#hero" class="brand" aria-label="Agro Harbour Industries Limited">
+    <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <rect width="40" height="40" fill="#14606B"/>
+      <path d="M6 27c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 4 3" stroke="#8FC1C4" stroke-width="2" fill="none"/>
+      <path d="M6 33c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 4 3" stroke="#0A2F37" stroke-width="2" fill="none"/>
+      <path d="M20 6v16M20 12c-4-1-7 0-9 3M20 12c4-1 7 0 9 3M20 17c-3-1-5 0-7 2M20 17c3-1 5 0 7 2" stroke="#E0A33A" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-text"><span class="brand-name">Agro Harbour</span><span class="brand-sub">Industries Limited</span></span>
+  </a>
+  <p>© 2026 Agro Harbour Industries Limited</p>
+  <ul>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#manure">Manure</a></li>
+    <li><a href="#plantation">Plantation</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</footer>
+
+<script>
+  var obs = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(function (el) { obs.observe(el); });
+</script>
+</body>
+</html>
